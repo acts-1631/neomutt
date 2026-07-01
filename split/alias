@@ -1,0 +1,10 @@
+static const struct MenuFuncOp OpAlias[] = {
+  { "delete-entry",                  OP_DELETE },
+  { "limit",                         OP_MAIN_LIMIT },
+  { "mail",                          OP_MAIL },
+  { "sort-alias",                    OP_SORT },
+  { "sort-alias-reverse",            OP_SORT_REVERSE },
+  { "tag-pattern",                   OP_MAIN_TAG_PATTERN },
+  { "undelete-entry",                OP_UNDELETE },
+  { "untag-pattern",                 OP_MAIN_UNTAG_PATTERN },
+

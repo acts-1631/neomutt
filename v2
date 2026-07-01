@@ -1,0 +1,25 @@
+Viewing Attachments
+
+There are four ways of viewing attachments.
+
+<view-mailcap> (m)
+	This will use the first matching mailcap entry.
+
+	If no matching mailcap entries are found, it will abort with an error message.
+
+<view-attach> (<Enter>)
+	Mutt will display internally supported MIME types (see ) in the pager.
+	This will respect auto_view settings, to determine whether to use a copiousoutput mailcap entry or just directly display the attachment.
+
+	Other MIME types will use the first matching mailcap entry.
+
+	If no matching mailcap entries are found, the attachment will be displayed in the pager as raw text.
+
+<view-pager>
+	Mutt will use the first matching copiousoutput mailcap entry to display the attachment in the pager (regardless of auto_view settings).
+
+	If no matching mailcap entries are found, the attachment will be displayed in the pager as raw text.
+
+<view-text> (T)
+	The attachment will always be displayed in the pager as raw text.
+

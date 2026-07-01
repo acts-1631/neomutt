@@ -1,0 +1,8 @@
+static const struct MenuFuncOp OpFuzzy[] = {
+  { "first-entry",                   OP_SELECT_FIRST_ENTRY },
+  { "last-entry",                    OP_SELECT_LAST_ENTRY },
+  { "next-entry",                    OP_SELECT_NEXT_ENTRY },
+  { "next-page",                     OP_SCROLL_PAGE_DOWN },
+  { "previous-entry",                OP_SELECT_PREVIOUS_ENTRY },
+  { "previous-page",                 OP_SCROLL_PAGE_UP },
+

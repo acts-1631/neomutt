@@ -1,0 +1,4 @@
+static const struct MenuFuncOp OpPostpone[] = {
+  { "delete-entry",                  OP_DELETE },
+  { "undelete-entry",                OP_UNDELETE },
+

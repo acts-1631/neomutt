@@ -1,0 +1,4 @@
+skip-headers  skip-headers               Scroll to first line after the headers
+skip-quoted   skip-quoted-text           Scroll past the next quoted block
+toggle-quoted toggle-quoted-text         Show/hide quoted text
+search-toggle toggle-search-highlighting Show/hide highlighting of search matches

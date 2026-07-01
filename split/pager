@@ -1,0 +1,6 @@
+static const struct MenuFuncOp OpPager[] = {
+  { "search-toggle",                 OP_SEARCH_TOGGLE },
+  { "skip-headers",                  OP_PAGER_SKIP_HEADERS },
+  { "skip-quoted",                   OP_PAGER_SKIP_QUOTED },
+  { "toggle-quoted",                 OP_PAGER_HIDE_QUOTED },
+

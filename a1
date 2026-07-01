@@ -1,0 +1,47 @@
+
+| `<half-down>`           | `<scroll-half-down>`             | Scroll down 1/2 page                           |                                                | "1/2" or "half a"? (see also sidebar)                |
+| `<half-up>`             | `<scroll-half-up>`               | Scroll up 1/2 page                             |                                                |                                                      |
+| `<next-line>`           | `<scroll-line-down>`             | Scroll down one line                           |                                                |                                                      |
+| `<previous-line>`       | `<scroll-line-up>`               | Scroll up one line                             |                                                |                                                      |
+| `<next-page>`           | `<scroll-page-down>`             | Move to the next page                          | Scroll down 1 page                             |                                                      |
+| `<previous-page>`       | `<scroll-page-up>`               | Move to the previous page                      | Scroll up 1 page                               | "1" or "one"? (see also sidebar)                     |
+| `<current-bottom>`      | `<scroll-selection-to-bottom>`   | Move entry to bottom of screen                 | *see [b]*                                      |                                                      |
+| `<current-middle>`      | `<scroll-selection-to-middle>`   | Move entry to middle of screen                 | *see [b]*                                      |                                                      |
+| `<current-top>`         | `<scroll-selection-to-top>`      | Move entry to top of screen                    | *see [b]*                                      |                                                      |
+|                         |                                  |                                                |                                                |                                                      |
+| `<select-entry>`        | `<activate-entry>`               | Select the current entry                       | Activate/Open/Act on currently selected entry  | [a]                                                  |
+| `<jump>`                | `<select-entry-by-number>`       | Jump to an index number                        | Select entry at [a/given] index number           | With or without "given"?; also [a]                   |
+| `<first-entry>`         | `<select-first-entry>`           | Move to the first entry                        | Select the first entry                         | [a]                                                  |
+| `<last-entry>`          | `<select-last-entry>`            | Move to the last entry                         | Select the last entry                          | [a]                                                  |
+| `<next-entry>`          | `<select-next-entry>`            | Move to the next entry                         | Select the next entry                          | [a]                                                  |
+| `<bottom-page>`         | `<select-page-bottom>`           | Move to the bottom of the page                 | Select entry at the bottom of the page         | [a]                                                  |
+| `<middle-page>`         | `<select-page-middle>`           | Move to the middle of the page                 | Select entry in the middle of the page         | [a]                                                  |
+| `<top-page>`            | `<select-page-top>`              | Move to the top of the page                    | Select entry at the top of the page            | [a]                                                  |
+| `<previous-entry>`      | `<select-previous-entry>`        | Move to the previous entry                     | Select the previous entry                      | [a]                                                  |
+|                         |                                  |                                                |                                                |                                                      |
+| `<tag-entry>`           | `<tag-entry>`                    | Tag the current entry                          |                                                |                                                      |
+| `<tag-prefix>`          | `<apply-to-tagged>`              | Apply next function to tagged messages         | Apply next function to tagged entries          | "message" -> "entry"                                 |
+| `<tag-prefix-cond>`     | `<apply-to-tagged-begin>`        | Apply next function ONLY to tagged messages    | Apply next function to tagged entries; skip to <apply-to-tagged-end> if nothing is tagged ||
+| `<end-cond>`            | `<apply-to-tagged-end>`          | End of conditional execution (noop)            | Noop; Indicates end of <apply-to-tagged-begin> |                                                      |
+|                         |                                  |                                                |                                                |                                                      |
+| `<check-stats>`         | `<check-stats>`                  | Calculate message statistics for all mailboxes |                                                |                                                      |
+| `<enter-command>`       | `<run-command>`                  | Enter a neomuttrc command                      | Execute a neomuttrc command                    |                                                      |
+| `<help>`                | `<show-help>`                    | This screen                                    | Open help screen (this screen)                 | maybe replace "open" with show/view/display decision |
+| `<redraw-screen>`       | `<redraw-screen>`                | Clear and redraw the screen                    |                                                |                                                      |
+| `<shell-escape>`        | `<run-shell-command>`            | Invoke a command in a subshell                 | Execute external program in a shell            | Needs impprovement                                   |
+| `<show-log-messages>`   | `<show-log>`                     | Show log (and debug) messages                  | Show log and debug messages                    | depending on show/view/display                       |
+| `<show-version>`        | `<show-version>`                 | Show the NeoMutt version number and date       |                                                | depending on show/view/display                       |
+| `<what-key>`            | `<show-keycode>`                 | Display the keycode for a key press            |                                                | depending on show/view/display                       |
+
+[a] Instead of "select" we can also use "Move indicator", "Move cursor".
+[b] `<scroll-selection-to-top>`, `<scroll-selection-to-middle>`, `<scroll-selection-to-bottom>`
+
+   Suggestions
+
+   -  "Scroll [view] placing the selection to the bottom"
+   -  "Scroll [view] until the selection is at the bottom"
+   -  "Scroll [view] such that the selection is at the bottom"
+
+   The word "view" is optional, hence the brackets.
+   The word "indicator" can be replaced by "cursor" or "highlight" if that is more understandable to the general audience.
+

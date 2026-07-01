@@ -1,0 +1,4 @@
+static const struct MenuFuncOp OpSmime[] = {
+  { "verify-key",                    OP_VERIFY_KEY },
+  { "view-name",                     OP_VIEW_ID },
+

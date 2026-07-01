@@ -1,0 +1,47 @@
+bounce-message        attach	index
+check-traditional-pgp attach	index
+compose-to-sender     attach	index
+extract-keys          attach	index
+followup-message      attach	index
+forward-message       attach	index
+forward-to-group      attach	index
+group-chat-reply      attach	index
+group-reply           attach	index
+list-reply            attach	index
+list-subscribe        attach	index	list
+list-unsubscribe      attach	index	list
+resend-message        attach	index
+
+display-toggle-weed   attach	compose	index
+edit-type             attach	compose	index
+pipe-entry            attach	compose	index
+pipe-message          attach	compose	index
+print-entry           attach	compose
+reply                 attach	compose	index
+view-attach           attach	compose
+view-mailcap          attach	compose
+view-pager            attach	compose
+view-text             attach	compose
+
+delete-entry          alias	attach	postpone
+undelete-entry        alias	attach	postpone
+
+limit                 alias	index	query
+show-limit            index
+
+tag-pattern           alias	index	query
+untag-pattern         alias	index	query
+
+sort                  alias	browser	index	query
+sort-reverse          alias	browser	index	query
+
+mail                  alias	index	query
+mailbox-list          browser	index
+
+verify-key            pgp	smime
+view-name             pgp	smime
+
+catchup               browser	index
+
+create-alias          index	query
+query                 index	query

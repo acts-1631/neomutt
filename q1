@@ -1,0 +1,11 @@
+Renamed:
+- `<preview-page-down>` -> `<preview-scroll-page-down>`
+- `<preview-page-up>`   -> `<preview-scroll-page-up>`
+
+Added:
+- `<preview-select-first-entry>`
+- `<preview-select-last-entry>`
+- `<preview-scroll-half-down>`
+- `<preview-scroll-half-up>`
+- `<preview-scroll-line-down>`
+- `<preview-scroll-line-up>`

@@ -1,0 +1,6 @@
+static const struct MenuFuncOp OpAutocrypt[] = {
+  { "create-account",                OP_AUTOCRYPT_CREATE_ACCT },
+  { "delete-account",                OP_AUTOCRYPT_DELETE_ACCT },
+  { "toggle-active",                 OP_AUTOCRYPT_TOGGLE_ACTIVE },
+  { "toggle-prefer-encrypt",         OP_AUTOCRYPT_TOGGLE_PREFER },
+

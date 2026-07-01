@@ -1,0 +1,9 @@
+view-attach       View attachment using mailcap entry if necessary
+view-mailcap      Force viewing of attachment using mailcap
+view-pager        View attachment in pager using copiousoutput mailcap entry
+view-text         View attachment as text
+
+view-alt          View multipart/alternative
+view-alt-mailcap  View multipart/alternative using mailcap
+view-alt-pager    View multipart/alternative in pager using copiousoutput mailcap entry
+view-alt-text     View multipart/alternative as text

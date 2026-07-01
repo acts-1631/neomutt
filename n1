@@ -1,0 +1,5 @@
+attach/functions.c:102:64:  { OP_ATTACH_VIEW,                        "\n" },             // <Enter>
+compose/functions.c:172:64:  { OP_ATTACH_VIEW,                        "\n" },             // <Enter>
+gui/functions.c:144:64:  { OP_ACTIVATE_ENTRY,                     "\n" },             // <Enter>
+index/functions.c:245:64:  { OP_DISPLAY_MESSAGE,                    "\n" },             // <Enter>
+pager/functions.c:99:64:  { OP_SCROLL_LINE_DOWN,                   "\n" },             // <Enter>

@@ -1,0 +1,29 @@
+backspace                     Delete the char in front of the cursor
+backward-char                 Move the cursor one character to the left
+backward-word                 Move the cursor to the beginning of the word
+bol                           Move the cursor to the beginning of the line
+capitalize-word               Capitalize the word in front of the cursor
+delete-char                   Delete the char under the cursor
+downcase-word                 Convert the word in front of the cursor to lower case
+eol                           Move the cursor to the end of the line
+forward-char                  Move the cursor one character to the right
+forward-word                  Move the cursor to the end of the word
+kill-eol                      Delete chars from the cursor to end of line
+kill-eow                      Delete chars from the cursor to the end of the word
+kill-line                     Delete chars from the cursor to beginning the line
+kill-whole-line               Delete all chars on the line
+kill-word                     Delete the word in front of the cursor
+quote-char                    Quote the next typed key
+transpose-chars               Transpose character under cursor with the previous one
+upcase-word                   Convert the word in front of the cursor to upper case
+
+history-search                View the history list
+history-select-next-entry     Select next newer entry in history list
+history-select-previous-entry Select next older entry in history list
+
+complete                      Auto-complete (general): aliases, mailboxes, files/dir
+complete-mailbox              Auto-complete from mailboxes with new mail
+complete-query                Auto-complete from alias query (external command)
+
+display-help                  Display the help screen
+redraw-screen                 Clear and redraw the screen

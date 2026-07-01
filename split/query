@@ -1,0 +1,11 @@
+const struct MenuFuncOp OpQuery[] = {
+  { "create-alias",                  OP_CREATE_ALIAS },
+  { "limit",                         OP_MAIN_LIMIT },
+  { "mail",                          OP_MAIL },
+  { "query",                         OP_QUERY },
+  { "query-append",                  OP_QUERY_APPEND },
+  { "sort",                          OP_SORT },
+  { "sort-reverse",                  OP_SORT_REVERSE },
+  { "tag-pattern",                   OP_MAIN_TAG_PATTERN },
+  { "untag-pattern",                 OP_MAIN_UNTAG_PATTERN },
+
